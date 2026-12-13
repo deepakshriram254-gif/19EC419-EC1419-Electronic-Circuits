@@ -14,3 +14,4 @@
 
 ## result
 Thus, the temperature sensor circuit to display the output on an LCD was designed and simulated, and the PCB for the circuit was created.
+ 
