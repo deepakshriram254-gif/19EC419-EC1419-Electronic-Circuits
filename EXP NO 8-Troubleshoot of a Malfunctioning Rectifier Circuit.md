@@ -6,8 +6,15 @@
 <img width="643" height="150" alt="image" src="https://github.com/user-attachments/assets/20f3fa20-64ed-4f77-bd24-223155f63f1d" />
 
 
-## tabulation
+## circuit diagram
+<img width="1600" height="1107" alt="image" src="https://github.com/user-attachments/assets/da18d22a-e3f3-4049-9ae9-f762e01cb173" />
 
-## attach graph sheet
+
+## calculation
+
+<img width="1026" height="1496" alt="image" src="https://github.com/user-attachments/assets/6cb45ef9-475b-45b0-9b1d-cd98f8b9ee6f" />
+
+<img width="1600" height="983" alt="image" src="https://github.com/user-attachments/assets/50d407ca-d1ba-43ff-965a-801d0c5c0716" />
 
 ## result
+Thus, the analysis of a malfunctioning rectifier was done, and the faults were identified. The circuit was troubleshooted to restore proper operation.
