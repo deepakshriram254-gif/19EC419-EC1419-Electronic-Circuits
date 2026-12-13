@@ -8,7 +8,14 @@
 
 
 ## Tabulation
+<img width="1600" height="1192" alt="image" src="https://github.com/user-attachments/assets/abdaaec3-cff5-4fbf-b7cc-8c674382fdde" />
 
 ## attach semilog graph
+<img width="1026" height="1556" alt="image" src="https://github.com/user-attachments/assets/761e651d-7ee0-44de-8a5d-6b4e149c1cd3" />
+
 
 ## result
+The troubleshooting of the Common Emitter Amplifier was successfully completed, and the following results were observed.
+1. Gain of amplifier = 8 dB
+2. Bandwidth of amplifier = 49,990 Hz
+3. Gain-Bandwidth Product = 125.47 kHz
